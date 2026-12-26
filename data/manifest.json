@@ -1,0 +1,10 @@
+{
+  "dataset_version": "0.1.0",
+  "seed": 260126,
+  "sha256": {
+    "data/dev/cases.jsonl": "dfaae563899a2823d90bb5fd7f783988469ac05deea493f6623124aa3a873ab0",
+    "data/dev/gold.jsonl": "b054ea00bf2f8826ec245ac31fff5cdd0bc216712d119e4c231860a8ced39601",
+    "data/heldout/cases.jsonl": "9d810d29ec646d46caf285153bd0377db27fac178975f91479a3260d0bf786fa",
+    "data/heldout/gold.jsonl": "8a850b985837bff2fa560a36f19545e1562131e24d56034810ee531c4bbad14e"
+  }
+}

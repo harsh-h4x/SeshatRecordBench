@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seshatrecordbench"
+version = "0.1.0"
+description = "Offline synthetic incident-record grounding benchmark and strict scorer"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Harsh Sharma"}]
+dependencies = []
+keywords = ["evaluation", "evidence", "incident-response", "grounding", "benchmark"]
+classifiers = ["Development Status :: 3 - Alpha", "Programming Language :: Python :: 3"]
+
+[project.scripts]
+seshatrecordbench = "seshatrecordbench.cli:main"
+
+[project.urls]
+Repository = "https://github.com/harsh-h4x/SeshatRecordBench"
+
+[tool.setuptools.packages.find]
+where = ["src"]

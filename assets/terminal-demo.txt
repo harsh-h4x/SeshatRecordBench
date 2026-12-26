@@ -1,0 +1,23 @@
+$ python --version
+Python 3.12.16
+$ seshatrecordbench --version
+0.1.0
+$ seshatrecordbench validate --cases data/heldout/cases.jsonl --gold data/heldout/gold.jsonl
+{
+  "split": "heldout",
+  "validated_cases": 40,
+  "validated_gold": 40
+}
+$ seshatrecordbench baseline --cases data/heldout/cases.jsonl > predictions.jsonl
+$ seshatrecordbench score ... > report.json
+First-choice/no-citation control (NOT a model run):
+  valid outputs      40/40
+  answer accuracy    12/40 = 30.0%
+  citation-set exact 5/40 = 12.5%
+  joint accuracy     0/40 = 0.0%
+  mean evidence F1   0.125
+$ python -m unittest discover -s tests -v
+----------------------------------------------------------------------
+Ran 23 tests in 0.279s
+
+OK

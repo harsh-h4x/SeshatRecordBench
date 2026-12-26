@@ -1,0 +1,7 @@
+include LICENSE DATA_LICENSE.md README.md SECURITY.md
+recursive-include docs *.md
+recursive-include data *.jsonl *.json
+recursive-include scripts *.py
+recursive-include tests *.py
+recursive-include examples *.jsonl *.json
+recursive-include assets *.txt *.png

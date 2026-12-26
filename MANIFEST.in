@@ -1,4 +1,4 @@
-include LICENSE DATA_LICENSE.md README.md SECURITY.md
+include LICENSE DATA_LICENSE.md README.md SECURITY.md CHANGELOG.md
 recursive-include docs *.md
 recursive-include data *.jsonl *.json
 recursive-include scripts *.py

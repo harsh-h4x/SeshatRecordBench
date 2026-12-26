@@ -4,6 +4,8 @@
 
 Named for the ancient Egyptian tradition of record keeping, SeshatRecordBench asks a model to answer strictly from three synthetic incident records, and cite the specific records supporting its answer. It checks source attribution, chronological reasoning, direct observation versus claim, abstention, and conflicting records. This is a model-agnostic **evaluation harness**, not an LLM, retrieval pipeline, agent or security scanner.
 
+**Tooling v0.1.1 · dataset v0.1.0.** This patch normalizes manifest paths to forward slashes on every OS. The original 60 cases, gold labels, split, seed and hashed dataset bytes are unchanged. The screenshot and saved baseline below were captured with v0.1.0; scoring behavior is unchanged. See [CHANGELOG](CHANGELOG.md).
+
 ## Corpus
 
 | Split | Cases | Cases per family |

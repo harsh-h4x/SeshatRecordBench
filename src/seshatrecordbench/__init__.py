@@ -2,4 +2,4 @@
 from .core import BenchmarkError, load_jsonl, score, validate
 
 __all__ = ["BenchmarkError", "load_jsonl", "score", "validate"]
-__version__ = "0.1.0"
+__version__ = "0.1.1"

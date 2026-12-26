@@ -4,7 +4,7 @@ Every scenario is an original fictional record bundle. Source authorship and
 gold answers are explicit below. Do not feed this generator or gold data to a
 model being evaluated. No external data is accessed.
 """
-from pathlib import Path
+from pathlib import Path, PurePath
 import hashlib
 import json
 import random
@@ -130,6 +130,11 @@ def canonical_line(data):
     return json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n"
 
 
+def manifest_key(path: PurePath, root: PurePath) -> str:
+    """Canonical repository-relative key, independent of OS path separators."""
+    return path.relative_to(root).as_posix()
+
+
 def generate():
     rng = random.Random(SEED)
     splits = {"dev": [], "heldout": []}
@@ -159,7 +164,7 @@ def generate():
             dest.write_bytes(data)
     files = {}
     for path in sorted((ROOT/"data").glob("*/*.jsonl")):
-        files[str(path.relative_to(ROOT))] = hashlib.sha256(path.read_bytes()).hexdigest()
+        files[manifest_key(path, ROOT)] = hashlib.sha256(path.read_bytes()).hexdigest()
     (ROOT/"data"/"manifest.json").write_bytes((json.dumps({"dataset_version":VERSION,"seed":SEED,"sha256":files},indent=2,sort_keys=True)+"\n").encode("utf-8"))
 
 

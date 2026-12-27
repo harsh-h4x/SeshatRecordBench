@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this synthetic evaluation harness, cite the software release and identify your evaluated model and settings. The benchmark has not been peer reviewed."
+title: SeshatRecordBench
+authors:
+  - family-names: Sharma
+    given-names: Harsh
+type: software
+version: 0.1.1
+date-released: 2026-12-27
+license: MIT
+repository-code: https://github.com/harsh-h4x/SeshatRecordBench
+url: https://github.com/harsh-h4x/SeshatRecordBench/releases/tag/v0.1.1
+keywords:
+  - evidence reasoning
+  - synthetic benchmark
+  - incident response
+  - model evaluation
+abstract: "An educational, reproducible evaluator with sixty original fictional cases for answer, citation, and abstention scoring. Public labels are not contamination-proof; this software is not a peer-reviewed research publication or certification."

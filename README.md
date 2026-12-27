@@ -1,5 +1,7 @@
 # SeshatRecordBench
 
+**[Try the live Evidence Benchmark →](https://harsh-h4x.github.io/demos/research/seshat/)** — Select an actual public development case, answer with citations, get joint scoring and export your session. Browser-side grading only; not a heldout model benchmark.
+
 An evaluation harness with 60 fictional incident cases. Each case asks a model to answer from three supplied records and cite supporting evidence. Scoring measures citation accuracy, chronology, observations versus claims, abstention and conflicting records. Named for the Egyptian tradition of record keeping; it is not a trained model, retrieval pipeline, agent or scanner.
 
 **Tooling v0.1.1 · dataset v0.1.0.** This patch normalizes manifest paths to forward slashes on every OS. The original 60 cases, gold labels, split, seed and hashed dataset bytes are unchanged. The screenshot and saved baseline below were captured with v0.1.0; scoring behavior is unchanged. See [CHANGELOG](CHANGELOG.md).

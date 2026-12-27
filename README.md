@@ -1,8 +1,6 @@
 # SeshatRecordBench
 
-**A small, reproducible benchmark for evidence-grounded incident reasoning.**
-
-Named for the ancient Egyptian tradition of record keeping, SeshatRecordBench asks a model to answer strictly from three synthetic incident records, and cite the specific records supporting its answer. It checks source attribution, chronological reasoning, direct observation versus claim, abstention, and conflicting records. This is a model-agnostic **evaluation harness**, not an LLM, retrieval pipeline, agent or security scanner.
+An evaluation harness with 60 fictional incident cases. Each case asks a model to answer from three supplied records and cite supporting evidence. Scoring measures citation accuracy, chronology, observations versus claims, abstention and conflicting records. Named for the Egyptian tradition of record keeping; it is not a trained model, retrieval pipeline, agent or scanner.
 
 **Tooling v0.1.1 · dataset v0.1.0.** This patch normalizes manifest paths to forward slashes on every OS. The original 60 cases, gold labels, split, seed and hashed dataset bytes are unchanged. The screenshot and saved baseline below were captured with v0.1.0; scoring behavior is unchanged. See [CHANGELOG](CHANGELOG.md).
 

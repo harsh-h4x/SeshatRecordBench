@@ -63,4 +63,6 @@ python -m unittest discover -s tests -v
 
 Compare hashes with [dataset manifest](data/manifest.json). The generator deterministically rewrites the public cases and gold fixtures. The CLI reads only explicitly selected local input, has a 4 MiB limit per file and does not evaluate model-generated executable content.
 
-This preview is a small educational evaluation, not a peer-reviewed benchmark, evidence authenticity system, compliance assertion or real security performance test. It cannot establish generalized model robustness, recall over production records, or resistance to attacks. MIT source and original synthetic data terms: [LICENSE](LICENSE), [DATA_LICENSE.md](DATA_LICENSE.md). AI-assisted authoring; independent review welcome.
+This preview is a small educational evaluation, not a peer-reviewed benchmark, evidence authenticity system, compliance assertion or real security performance test. It cannot establish generalized model robustness, recall over production records, or resistance to attacks. MIT source and original synthetic data terms: [LICENSE](LICENSE), [DATA_LICENSE.md](DATA_LICENSE.md). Authoring used AI assistance.
+
+**Verification checked 29 December 2026:** [4/4 CI jobs passed](https://github.com/harsh-h4x/SeshatRecordBench/actions/runs/52117221448) for Linux and Windows Python 3.11/3.12 evaluation harness tests; these are not model evaluations. This records the tested revision, not a new production-readiness certification.
